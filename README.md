@@ -86,3 +86,10 @@ I risultati vengono salvati in [`benchmark_results.json`](./benchmark_results.js
 
 - Bessa et al. (Meta FAIR), *e-means: outperforming k-means (in one-tenth the epochs)* — https://arxiv.org/abs/2611.09501
 - Dataset Kaggle: [`eihabsaatialsoruji/bigdata-with-ground-truth-4-k-means-clustering`](https://www.kaggle.com/datasets/eihabsaatialsoruji/bigdata-with-ground-truth-4-k-means-clustering)
+
+---
+
+## Licenza
+
+Il codice di questo progetto è distribuito sotto licenza **MIT** — vedi [`LICENSE`](./LICENSE). Il dataset Kaggle e il paper arXiv di riferimento mantengono le rispettive licenze originali.
+
